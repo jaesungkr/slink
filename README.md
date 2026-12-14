@@ -4,9 +4,12 @@ Windows에서 잠시 보이지 않게 하고 싶은 앱 창을 숨기고, 필요
 
 **한국어** · [English](README.en.md)
 
-[**Windows용 Slink.exe 다운로드**](https://github.com/jaesungkr/slink/releases/latest/download/Slink.exe) · [다운로드 및 실행 안내](docs/download.md) · [릴리스 기록](https://github.com/jaesungkr/slink/releases)
+## 다운로드와 사용 가이드
 
-별도 설치 과정 없이 실행합니다. Windows 10/11용이며 macOS와 Linux는 지원하지 않습니다.
+- **[Windows용 Slink.exe 다운로드](https://github.com/jaesungkr/slink/releases/latest/download/Slink.exe)**: GitHub에 올린 공식 실행 파일입니다. Windows 10/11에서 설치 없이 실행할 수 있습니다.
+- **[Slink 사용 화면 보기](https://extrememanual.net/61237)**: 익스트림 매뉴얼이 이전 버전(v3.2.2)으로 창을 숨기고 복원하는 방법을 소개합니다. 최신 파일은 위 다운로드 링크에서 받으세요.
+
+[최신 릴리스와 변경 사항](https://github.com/jaesungkr/slink/releases/latest) · [실행 및 문제 해결](docs/download.md)
 
 ## 무엇을 할 수 있나요?
 
