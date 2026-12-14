@@ -4,9 +4,12 @@ A small Windows utility for hiding app windows and bringing them back when neede
 
 [한국어](README.md) · **English**
 
-[**Download Slink.exe for Windows**](https://github.com/jaesungkr/slink/releases/latest/download/Slink.exe) · [Download and setup guide](docs/download.md#english) · [Release history](https://github.com/jaesungkr/slink/releases)
+## Download and usage guide
 
-Run the executable without a separate installer. Intended for Windows 10/11; macOS and Linux are not supported.
+- **[Download Slink.exe for Windows](https://github.com/jaesungkr/slink/releases/latest/download/Slink.exe)**: The official executable from GitHub. Runs on Windows 10/11 without an installer.
+- **[See Slink in use](https://extrememanual.net/61237)**: Extreme Manual's Korean walkthrough shows how to hide and restore windows in v3.2.2. Use the download link above for the latest version.
+
+[Latest release and changes](https://github.com/jaesungkr/slink/releases/latest) · [Getting started and troubleshooting](docs/download.md#english)
 
 ## What it does
 
